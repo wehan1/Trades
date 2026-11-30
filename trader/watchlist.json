@@ -1,10 +1,10 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-11-27T14:56:20Z",
+  "created_at": "2026-11-30T14:56:24Z",
   "mode": "orb",
-  "as_of": "2026-11-27 09:56 ET",
-  "universe": 41,
-  "scanned": 41,
+  "as_of": "2026-11-30 09:56 ET",
+  "universe": 44,
+  "scanned": 42,
   "failed": 0,
   "unconfirmed": 0,
   "source": "yahoo",
@@ -17,121 +17,43 @@
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
     {
-      "symbol": "CMCSA",
+      "symbol": "BB",
       "setups": [
         "orb"
       ],
-      "price": 26.07,
+      "price": 9.22,
       "at": "9:50 AM",
       "bar_start": "09:45",
       "bar_index": 3,
-      "or_high": 26.02,
-      "or_low": 25.73,
-      "pct_over": 0.19
+      "or_high": 9.2,
+      "or_low": 9.01,
+      "pct_over": 0.16
     },
     {
-      "symbol": "CNH",
+      "symbol": "STNE",
       "setups": [
         "orb"
       ],
-      "price": 12.03,
+      "price": 8.34,
       "at": "9:50 AM",
       "bar_start": "09:45",
       "bar_index": 3,
-      "or_high": 11.99,
-      "or_low": 11.82,
-      "pct_over": 0.33
+      "or_high": 8.3,
+      "or_low": 8.02,
+      "pct_over": 0.54
     },
     {
-      "symbol": "DIS",
+      "symbol": "NTSK",
       "setups": [
         "orb"
       ],
-      "price": 126.93,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 126.89,
-      "or_low": 125.45,
-      "pct_over": 0.04
-    },
-    {
-      "symbol": "HDB",
-      "setups": [
-        "orb"
-      ],
-      "price": 28.57,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 28.49,
-      "or_low": 28.14,
-      "pct_over": 0.26
-    },
-    {
-      "symbol": "IBN",
-      "setups": [
-        "orb"
-      ],
-      "price": 35.98,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 35.85,
-      "or_low": 35.48,
-      "pct_over": 0.38
-    },
-    {
-      "symbol": "INFY",
-      "setups": [
-        "orb"
-      ],
-      "price": 13.09,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 13.04,
-      "or_low": 12.69,
-      "pct_over": 0.35
-    },
-    {
-      "symbol": "INSM",
-      "setups": [
-        "orb"
-      ],
-      "price": 170.68,
-      "at": "9:50 AM",
-      "bar_start": "09:45",
-      "bar_index": 3,
-      "or_high": 170.66,
-      "or_low": 170.25,
-      "pct_over": 0.01
-    },
-    {
-      "symbol": "PINS",
-      "setups": [
-        "orb"
-      ],
-      "price": 20.58,
+      "price": 29.15,
       "at": "9:55 AM",
       "bar_start": "09:50",
       "bar_index": 4,
-      "or_high": 20.53,
-      "or_low": 19.81,
-      "pct_over": 0.27
-    },
-    {
-      "symbol": "VZ",
-      "setups": [
-        "orb"
-      ],
-      "price": 47.58,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 47.56,
-      "or_low": 47.14,
-      "pct_over": 0.04
+      "or_high": 28.96,
+      "or_low": 28.1,
+      "pct_over": 0.64
     }
   ]
 }
