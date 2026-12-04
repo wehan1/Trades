@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "TSLA",
+  "symbol": "VSXY",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "status": "triggered",
   "time": "9:50 AM",
   "bar_start": "09:45",
   "bar_index": 3,
-  "price": 422.95,
-  "level": 422.92,
+  "price": 76.62,
+  "level": 75.95,
   "interval": "5m",
   "opening_range": {
-    "high": 422.92,
-    "low": 418.08,
+    "high": 75.95,
+    "low": 72.77,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-03T14:56:55Z",
+  "checked_at": "2026-12-04T14:57:22Z",
   "reason": "the 9:45 bar closed above the range high"
 }
