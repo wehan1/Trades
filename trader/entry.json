@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "NOW",
+  "symbol": "CMCSA",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "status": "triggered",
-  "time": "9:50 AM",
-  "bar_start": "09:45",
-  "bar_index": 3,
-  "price": 86.18,
-  "level": 85.88,
+  "time": "9:55 AM",
+  "bar_start": "09:50",
+  "bar_index": 4,
+  "price": 27.47,
+  "level": 27.46,
   "interval": "5m",
   "opening_range": {
-    "high": 85.88,
-    "low": 83.39,
+    "high": 27.46,
+    "low": 26.97,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-08T14:56:09Z",
-  "reason": "the 9:45 bar closed above the range high"
+  "checked_at": "2026-12-09T14:57:18Z",
+  "reason": "the 9:50 bar closed above the range high"
 }
