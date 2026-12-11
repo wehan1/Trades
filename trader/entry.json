@@ -1,0 +1,22 @@
+{
+  "created_by": "trader-entry",
+  "symbol": "SKYD",
+  "setup": "orb",
+  "side": "buy",
+  "date": "2026-12-11",
+  "status": "triggered",
+  "time": "9:55 AM",
+  "bar_start": "09:50",
+  "bar_index": 4,
+  "price": 7.09,
+  "level": 7.08,
+  "interval": "5m",
+  "opening_range": {
+    "high": 7.08,
+    "low": 6.95,
+    "minutes": 15
+  },
+  "source": "yahoo",
+  "checked_at": "2026-12-11T14:55:55Z",
+  "reason": "the 9:50 bar closed above the range high"
+}

@@ -1,0 +1,28 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "SKYD",
+  "side": "buy",
+  "date": "2026-12-11",
+  "setup": "orb",
+  "entry": 7.09,
+  "entry_time": "9:55 AM",
+  "entry_bar": 4,
+  "interval": "5m",
+  "opening_range": {
+    "high": 7.08,
+    "low": 6.95,
+    "minutes": 15
+  },
+  "stop": 7.01,
+  "stop_rule": "or_mid",
+  "stop_label": "opening-range midpoint",
+  "target": 7.25,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 0.08,
+  "reward_risk": 2.0,
+  "flat_by": "15:55",
+  "stop_detail": "($7.08 + $6.95) / 2 = $7.015, rounded down",
+  "created_at": "2026-12-11T14:55:55Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
+}
