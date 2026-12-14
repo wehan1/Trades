@@ -1,10 +1,10 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-11T14:55:34Z",
+  "created_at": "2026-12-14T14:55:33Z",
   "mode": "orb",
-  "as_of": "2026-12-11 09:55 ET",
-  "universe": 18,
-  "scanned": 16,
+  "as_of": "2026-12-14 09:55 ET",
+  "universe": 41,
+  "scanned": 40,
   "failed": 0,
   "unconfirmed": 0,
   "source": "yahoo",
@@ -17,56 +17,147 @@
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
     {
-      "symbol": "MEI",
+      "symbol": "AAL",
       "setups": [
         "orb"
       ],
-      "price": 5.33,
+      "price": 13.03,
       "at": "9:50 AM",
       "bar_start": "09:45",
       "bar_index": 3,
-      "or_high": 5.15,
-      "or_low": 4.45,
-      "pct_over": 3.5
+      "or_high": 13.02,
+      "or_low": 12.84,
+      "pct_over": 0.12
+    },
+    {
+      "symbol": "AGNC",
+      "setups": [
+        "orb"
+      ],
+      "price": 8.19,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 8.16,
+      "or_low": 8.05,
+      "pct_over": 0.36
+    },
+    {
+      "symbol": "BSX",
+      "setups": [
+        "orb"
+      ],
+      "price": 44.8,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 44.73,
+      "or_low": 44.21,
+      "pct_over": 0.16
+    },
+    {
+      "symbol": "CDE",
+      "setups": [
+        "orb"
+      ],
+      "price": 12.56,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 12.55,
+      "or_low": 12.4,
+      "pct_over": 0.06
+    },
+    {
+      "symbol": "HBAN",
+      "setups": [
+        "orb"
+      ],
+      "price": 13.11,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 13.09,
+      "or_low": 12.8,
+      "pct_over": 0.19
+    },
+    {
+      "symbol": "PBR",
+      "setups": [
+        "orb"
+      ],
+      "price": 15.65,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 15.64,
+      "or_low": 15.49,
+      "pct_over": 0.03
+    },
+    {
+      "symbol": "RBLX",
+      "setups": [
+        "orb"
+      ],
+      "price": 74.01,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 73.83,
+      "or_low": 72.34,
+      "pct_over": 0.24
     },
     {
       "symbol": "RKT",
       "setups": [
         "orb"
       ],
-      "price": 15.48,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 15.4,
-      "or_low": 15.09,
-      "pct_over": 0.49
+      "price": 15.89,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 15.87,
+      "or_low": 15.44,
+      "pct_over": 0.09
     },
     {
-      "symbol": "SKYD",
+      "symbol": "SHOP",
       "setups": [
         "orb"
       ],
-      "price": 7.09,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 7.08,
-      "or_low": 6.95,
-      "pct_over": 0.07
+      "price": 166.79,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 166.65,
+      "or_low": 160.19,
+      "pct_over": 0.08
     },
     {
-      "symbol": "VKTX",
+      "symbol": "SKHY",
       "setups": [
         "orb"
       ],
-      "price": 41.15,
-      "at": "9:55 AM",
-      "bar_start": "09:50",
-      "bar_index": 4,
-      "or_high": 41.1,
-      "or_low": 38.61,
-      "pct_over": 0.11
+      "price": 132.14,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 131.55,
+      "or_low": 127.59,
+      "pct_over": 0.45
+    },
+    {
+      "symbol": "SNAP",
+      "setups": [
+        "orb"
+      ],
+      "price": 5.68,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 5.61,
+      "or_low": 5.42,
+      "pct_over": 1.16
     }
   ]
 }

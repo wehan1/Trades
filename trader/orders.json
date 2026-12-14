@@ -1,29 +1,50 @@
 {
   "created_by": "trader-budget",
-  "created_at": "2026-12-11T14:55:59Z",
+  "created_at": "2026-12-14T14:56:16Z",
   "status": "proposed",
   "paper": true,
   "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
-  "source": "trader/plan.json (SKYD orb 2026-12-11)",
+  "source": "trader/plan.json (BSX orb 2026-12-14)",
   "orders": [
     {
-      "symbol": "SKYD",
+      "symbol": "BSX",
       "side": "buy",
-      "qty": "564",
+      "qty": "89",
       "type": "market",
       "time_in_force": "day",
       "order_class": "bracket",
-      "take_profit_limit_price": "7.25",
-      "stop_loss_stop_price": "7.01",
-      "why": "opening-range breakout on SKYD: 564 shares, bound by your position cap (564 x 0.08 = $45.12 at the stop)",
+      "take_profit_limit_price": "45.46",
+      "stop_loss_stop_price": "44.47",
+      "why": "opening-range breakout on BSX: 89 shares, bound by your position cap (89 x 0.33 = $29.37 at the stop)",
       "plan": {
-        "entry": 7.09,
-        "stop": 7.01,
-        "target": 7.25,
-        "risk_per_share": 0.08,
-        "max_loss": 45.12,
+        "entry": 44.8,
+        "stop": 44.47,
+        "target": 45.46,
+        "risk_per_share": 0.33,
+        "max_loss": 29.37,
         "setup": "orb",
-        "entry_time": "9:55 AM",
+        "entry_time": "9:50 AM",
+        "flat_by": "15:55"
+      }
+    },
+    {
+      "symbol": "CDE",
+      "side": "buy",
+      "qty": "318",
+      "type": "market",
+      "time_in_force": "day",
+      "order_class": "bracket",
+      "take_profit_limit_price": "12.74",
+      "stop_loss_stop_price": "12.47",
+      "why": "opening-range breakout on CDE: 318 shares, bound by your position cap (318 x 0.09 = $28.62 at the stop)",
+      "plan": {
+        "entry": 12.56,
+        "stop": 12.47,
+        "target": 12.74,
+        "risk_per_share": 0.09,
+        "max_loss": 28.62,
+        "setup": "orb",
+        "entry_time": "9:50 AM",
         "flat_by": "15:55"
       }
     }

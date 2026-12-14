@@ -1,43 +1,67 @@
 {
-  "date": "2026-12-11",
-  "now_new_york": "2026-12-11 09:55",
+  "date": "2026-12-14",
+  "now_new_york": "2026-12-14 09:56",
   "paper": true,
   "results": [
     {
       "index": 1,
-      "symbol": "SKYD",
+      "symbol": "BSX",
       "side": "buy",
       "kind": "entry",
-      "amount": "564 shares",
-      "value_usd": 3998.76,
-      "entry_ref": 7.09,
+      "amount": "89 shares",
+      "value_usd": 3987.2,
+      "entry_ref": 44.8,
       "entry_ref_from": "plan",
-      "stop": 7.01,
-      "target": 7.25,
-      "risk_per_share": 0.08,
-      "max_loss": 45.12,
+      "stop": 44.47,
+      "target": 45.46,
+      "risk_per_share": 0.33,
+      "max_loss": 29.37,
       "reward_risk": 2.0,
-      "fingerprint": "ee73ca5c3fad6d65",
+      "fingerprint": "e81c046919559ebc",
       "verdict": "PASS",
       "reasons": [],
       "warnings": [],
       "info": [
-        "entry 7.09 (the plan's entry), stop 7.01, target 7.25: risk 0.08 a share",
-        "max loss $45.12 (limit $100), reward:risk 2.00 (min 2)",
+        "entry 44.80 (the plan's entry), stop 44.47, target 45.46: risk 0.33 a share",
+        "max loss $29.37 (limit $100), reward:risk 2.00 (min 2)",
         "today before this: 0 of 3 trades, $0 of $300 daily loss"
+      ]
+    },
+    {
+      "index": 2,
+      "symbol": "CDE",
+      "side": "buy",
+      "kind": "entry",
+      "amount": "318 shares",
+      "value_usd": 3994.08,
+      "entry_ref": 12.56,
+      "entry_ref_from": "plan",
+      "stop": 12.47,
+      "target": 12.74,
+      "risk_per_share": 0.09,
+      "max_loss": 28.62,
+      "reward_risk": 2.0,
+      "fingerprint": "aad3659b191f7339",
+      "verdict": "PASS",
+      "reasons": [],
+      "warnings": [],
+      "info": [
+        "entry 12.56 (the plan's entry), stop 12.47, target 12.74: risk 0.09 a share",
+        "max loss $28.62 (limit $100), reward:risk 2.00 (min 2)",
+        "today before this: 1 of 3 trades, $29.37 of $300 daily loss"
       ]
     }
   ],
-  "pass": 1,
+  "pass": 2,
   "block": 0,
   "warnings": [],
-  "cash_after": 16001.24,
+  "cash_after": 12018.72,
   "today": {
     "orders_placed": 0,
     "entries_placed": 0,
     "loss_at_risk": 0.0,
     "day_trades_5d": 0
   },
-  "checked_at": "2026-12-11T14:55:59Z",
+  "checked_at": "2026-12-14T14:56:20Z",
   "orders_file": "trader/orders.json"
 }

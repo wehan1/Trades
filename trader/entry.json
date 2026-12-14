@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "SKYD",
+  "symbol": "CDE",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-11",
+  "date": "2026-12-14",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 7.09,
-  "level": 7.08,
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 12.56,
+  "level": 12.55,
   "interval": "5m",
   "opening_range": {
-    "high": 7.08,
-    "low": 6.95,
+    "high": 12.55,
+    "low": 12.4,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-11T14:55:55Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-14T14:56:16Z",
+  "reason": "the 9:45 bar closed above the range high"
 }
