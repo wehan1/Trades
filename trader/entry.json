@@ -1,0 +1,22 @@
+{
+  "created_by": "trader-entry",
+  "symbol": "UBER",
+  "setup": "orb",
+  "side": "buy",
+  "date": "2026-12-17",
+  "status": "triggered",
+  "time": "9:55 AM",
+  "bar_start": "09:50",
+  "bar_index": 4,
+  "price": 59.72,
+  "level": 59.57,
+  "interval": "5m",
+  "opening_range": {
+    "high": 59.57,
+    "low": 58.42,
+    "minutes": 15
+  },
+  "source": "yahoo",
+  "checked_at": "2026-12-17T14:57:41Z",
+  "reason": "the 9:50 bar closed above the range high"
+}
