@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "UBER",
+  "symbol": "WMB",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 59.72,
-  "level": 59.57,
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 71.87,
+  "level": 71.54,
   "interval": "5m",
   "opening_range": {
-    "high": 59.57,
-    "low": 58.42,
+    "high": 71.54,
+    "low": 70.4,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-17T14:57:41Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-18T14:57:35Z",
+  "reason": "the 9:45 bar closed above the range high"
 }
