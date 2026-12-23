@@ -1,0 +1,31 @@
+{
+  "created_by": "trader-budget",
+  "created_at": "2026-12-23T14:56:14Z",
+  "status": "proposed",
+  "paper": true,
+  "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
+  "source": "trader/plan.json (VZ orb 2026-12-23)",
+  "orders": [
+    {
+      "symbol": "VZ",
+      "side": "buy",
+      "qty": "78",
+      "type": "market",
+      "time_in_force": "day",
+      "order_class": "bracket",
+      "take_profit_limit_price": "51.42",
+      "stop_loss_stop_price": "50.70",
+      "why": "opening-range breakout on VZ: 78 shares, bound by your position cap (78 x 0.24 = $18.72 at the stop)",
+      "plan": {
+        "entry": 50.94,
+        "stop": 50.7,
+        "target": 51.42,
+        "risk_per_share": 0.24,
+        "max_loss": 18.72,
+        "setup": "orb",
+        "entry_time": "9:55 AM",
+        "flat_by": "15:55"
+      }
+    }
+  ]
+}

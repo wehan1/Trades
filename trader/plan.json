@@ -1,0 +1,28 @@
+{
+  "created_by": "trader-exit",
+  "symbol": "VZ",
+  "side": "buy",
+  "date": "2026-12-23",
+  "setup": "orb",
+  "entry": 50.94,
+  "entry_time": "9:55 AM",
+  "entry_bar": 4,
+  "interval": "5m",
+  "opening_range": {
+    "high": 50.88,
+    "low": 50.53,
+    "minutes": 15
+  },
+  "stop": 50.7,
+  "stop_rule": "or_mid",
+  "stop_label": "opening-range midpoint",
+  "target": 51.42,
+  "target_r": 2.0,
+  "target_label": "2R (two times the risk)",
+  "risk_per_share": 0.24,
+  "reward_risk": 2.0,
+  "flat_by": "15:55",
+  "stop_detail": "($50.88 + $50.53) / 2 = $50.705, rounded down",
+  "created_at": "2026-12-23T14:56:13Z",
+  "note": "A stop is a plan, not a guarantee: a gap or a fast market can fill past it."
+}
