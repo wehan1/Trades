@@ -3,20 +3,20 @@
   "symbol": "VZ",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "status": "triggered",
   "time": "9:55 AM",
   "bar_start": "09:50",
   "bar_index": 4,
-  "price": 50.94,
-  "level": 50.88,
+  "price": 51.26,
+  "level": 51.22,
   "interval": "5m",
   "opening_range": {
-    "high": 50.88,
-    "low": 50.53,
+    "high": 51.22,
+    "low": 50.86,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-23T14:56:13Z",
+  "checked_at": "2026-12-24T14:56:20Z",
   "reason": "the 9:50 bar closed above the range high"
 }

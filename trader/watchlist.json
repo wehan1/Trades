@@ -1,10 +1,10 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-23T14:55:53Z",
+  "created_at": "2026-12-24T14:55:49Z",
   "mode": "orb",
-  "as_of": "2026-12-23 09:55 ET",
-  "universe": 25,
-  "scanned": 25,
+  "as_of": "2026-12-24 09:55 ET",
+  "universe": 21,
+  "scanned": 20,
   "failed": 0,
   "unconfirmed": 0,
   "source": "yahoo",
@@ -17,29 +17,94 @@
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
   "hits": [
     {
-      "symbol": "AGLT",
+      "symbol": "F",
       "setups": [
         "orb"
       ],
-      "price": 17.49,
+      "price": 12.62,
       "at": "9:50 AM",
       "bar_start": "09:45",
       "bar_index": 3,
-      "or_high": 17.23,
-      "or_low": 16.01,
-      "pct_over": 1.52
+      "or_high": 12.62,
+      "or_low": 12.56,
+      "pct_over": 0.04
+    },
+    {
+      "symbol": "NVDA",
+      "setups": [
+        "orb"
+      ],
+      "price": 143.21,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 142.36,
+      "or_low": 139.88,
+      "pct_over": 0.6
     },
     {
       "symbol": "SMCI",
       "setups": [
         "orb"
       ],
-      "price": 26.75,
+      "price": 27.96,
       "at": "9:50 AM",
       "bar_start": "09:45",
       "bar_index": 3,
-      "or_high": 26.57,
-      "or_low": 25.76,
+      "or_high": 27.74,
+      "or_low": 27.26,
+      "pct_over": 0.8
+    },
+    {
+      "symbol": "WYFI",
+      "setups": [
+        "orb"
+      ],
+      "price": 7.61,
+      "at": "9:50 AM",
+      "bar_start": "09:45",
+      "bar_index": 3,
+      "or_high": 7.6,
+      "or_low": 6.76,
+      "pct_over": 0.13
+    },
+    {
+      "symbol": "CRWV",
+      "setups": [
+        "orb"
+      ],
+      "price": 56.84,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 56.6,
+      "or_low": 54.9,
+      "pct_over": 0.42
+    },
+    {
+      "symbol": "PLTR",
+      "setups": [
+        "orb"
+      ],
+      "price": 209.36,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 209.35,
+      "or_low": 206.94,
+      "pct_over": 0.01
+    },
+    {
+      "symbol": "UUUU",
+      "setups": [
+        "orb"
+      ],
+      "price": 6.66,
+      "at": "9:55 AM",
+      "bar_start": "09:50",
+      "bar_index": 4,
+      "or_high": 6.61,
+      "or_low": 6.2,
       "pct_over": 0.68
     },
     {
@@ -47,13 +112,13 @@
       "setups": [
         "orb"
       ],
-      "price": 50.94,
+      "price": 51.26,
       "at": "9:55 AM",
       "bar_start": "09:50",
       "bar_index": 4,
-      "or_high": 50.88,
-      "or_low": 50.53,
-      "pct_over": 0.12
+      "or_high": 51.22,
+      "or_low": 50.86,
+      "pct_over": 0.07
     }
   ]
 }
