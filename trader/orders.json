@@ -1,51 +1,51 @@
 {
   "created_by": "trader-budget",
-  "created_at": "2026-12-24T14:56:20Z",
+  "created_at": "2026-12-28T14:56:09Z",
   "status": "proposed",
   "paper": true,
   "note": "Proposals only. Nothing is placed until trader-risk passes each order and you say yes to it in the chat.",
-  "source": "trader/plan.json (NVDA orb 2026-12-24)",
+  "source": "trader/plan.json (CMCSA orb 2026-12-28)",
   "orders": [
     {
-      "symbol": "NVDA",
+      "symbol": "CMCSA",
       "side": "buy",
-      "qty": "27",
+      "qty": "144",
       "type": "market",
       "time_in_force": "day",
       "order_class": "bracket",
-      "take_profit_limit_price": "147.39",
-      "stop_loss_stop_price": "141.12",
-      "why": "opening-range breakout on NVDA: 27 shares, bound by your position cap (27 x 2.09 = $56.43 at the stop)",
+      "take_profit_limit_price": "27.92",
+      "stop_loss_stop_price": "27.44",
+      "why": "opening-range breakout on CMCSA: 144 shares, bound by your position cap (144 x 0.16 = $23.04 at the stop)",
       "plan": {
-        "entry": 143.21,
-        "stop": 141.12,
-        "target": 147.39,
-        "risk_per_share": 2.09,
-        "max_loss": 56.43,
+        "entry": 27.6,
+        "stop": 27.44,
+        "target": 27.92,
+        "risk_per_share": 0.16,
+        "max_loss": 23.04,
         "setup": "orb",
         "entry_time": "9:50 AM",
-        "flat_by": "12:55"
+        "flat_by": "15:55"
       }
     },
     {
       "symbol": "VZ",
       "side": "buy",
-      "qty": "78",
+      "qty": "77",
       "type": "market",
       "time_in_force": "day",
       "order_class": "bracket",
-      "take_profit_limit_price": "51.70",
-      "stop_loss_stop_price": "51.04",
-      "why": "opening-range breakout on VZ: 78 shares, bound by your position cap (78 x 0.22 = $17.16 at the stop)",
+      "take_profit_limit_price": "51.94",
+      "stop_loss_stop_price": "51.49",
+      "why": "opening-range breakout on VZ: 77 shares, bound by your position cap (77 x 0.15 = $11.55 at the stop)",
       "plan": {
-        "entry": 51.26,
-        "stop": 51.04,
-        "target": 51.7,
-        "risk_per_share": 0.22,
-        "max_loss": 17.16,
+        "entry": 51.64,
+        "stop": 51.49,
+        "target": 51.94,
+        "risk_per_share": 0.15,
+        "max_loss": 11.55,
         "setup": "orb",
-        "entry_time": "9:55 AM",
-        "flat_by": "12:55"
+        "entry_time": "9:50 AM",
+        "flat_by": "15:55"
       }
     }
   ]
