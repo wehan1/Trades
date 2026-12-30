@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "CSCO",
+  "symbol": "PANW",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-29",
+  "date": "2026-12-30",
   "status": "triggered",
   "time": "9:55 AM",
   "bar_start": "09:50",
   "bar_index": 4,
-  "price": 133.89,
-  "level": 133.85,
+  "price": 535.4,
+  "level": 534.23,
   "interval": "5m",
   "opening_range": {
-    "high": 133.85,
-    "low": 131.81,
+    "high": 534.23,
+    "low": 516.09,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-29T14:56:02Z",
+  "checked_at": "2026-12-30T14:56:10Z",
   "reason": "the 9:50 bar closed above the range high"
 }
