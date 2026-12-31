@@ -1,22 +1,22 @@
 {
   "created_by": "trader-entry",
-  "symbol": "PANW",
+  "symbol": "CRWD",
   "setup": "orb",
   "side": "buy",
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "status": "triggered",
-  "time": "9:55 AM",
-  "bar_start": "09:50",
-  "bar_index": 4,
-  "price": 535.4,
-  "level": 534.23,
+  "time": "9:50 AM",
+  "bar_start": "09:45",
+  "bar_index": 3,
+  "price": 276.41,
+  "level": 275.88,
   "interval": "5m",
   "opening_range": {
-    "high": 534.23,
-    "low": 516.09,
+    "high": 275.88,
+    "low": 270.38,
     "minutes": 15
   },
   "source": "yahoo",
-  "checked_at": "2026-12-30T14:56:10Z",
-  "reason": "the 9:50 bar closed above the range high"
+  "checked_at": "2026-12-31T14:55:46Z",
+  "reason": "the 9:45 bar closed above the range high"
 }
